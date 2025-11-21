@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Tab Productivity Agent",
+  "version": "1.0",
+  "description": "Analyzes tab usage and suggests stale tabs to close.",
+  "permissions": [
+    "tabs",
+    "alarms",
+    "storage"
+  ],
+  "host_permissions": [
+    "<all_urls>"
+  ],
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; style-src 'self' 'unsafe-inline' https://cdn.tailwindcss.com"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Tab Agent Dashboard"
+  }
+}

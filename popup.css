@@ -1,0 +1,29 @@
+/* Custom styles for the app container - keep it small for a popup */
+.app-container {
+    font-family: 'Inter', sans-serif;
+    width: 400px; /* Constrain popup width */
+    max-height: 600px; /* Constrain popup height */
+    overflow-y: auto;
+    background-color: #f7f9fb;
+    color: #1f2937;
+}
+
+/* Style for the button simulating the periodic check */
+#runAnalysisBtn {
+    transition: all 0.2s;
+}
+
+#runAnalysisBtn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(79, 70, 229, 0.4);
+}
+
+/* Custom style for the tab list container */
+.tab-list-item {
+    border-left: 4px solid transparent;
+    transition: all 0.3s ease;
+}
+
+.stale-tab {
+    border-left-color: #ef4444; /* Red for stale tabs */
+}
