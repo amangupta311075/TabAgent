@@ -12,13 +12,19 @@
     "<all_urls>"
   ],
   "content_security_policy": {
-    "extension_pages": "script-src 'self'; style-src 'self' 'unsafe-inline' https://cdn.tailwindcss.com"
+    "extension_pages": "script-src 'self'; style-src 'self' 'unsafe-inline'"
   },
   "background": {
     "service_worker": "background.js"
   },
   "action": {
     "default_popup": "popup.html",
-    "default_title": "Tab Agent Dashboard"
+    "default_title": "Tab Agent Dashboard",
+    "default_icon": {
+      "128": "icon128.png"
+    }
+  },
+  "icons": {
+    "128": "icon128.png"
   }
 }
